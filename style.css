@@ -1,0 +1,122 @@
+html {
+  background: aliceblue;
+}
+
+
+body {
+  background-color: #E6F2FA;
+  font-family: Arial;
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #009EDB;
+  border-radius: 8px;
+  justify-content: center;
+  display: flex;
+}
+
+ul li a {
+  display: block;
+  color: rgb(255, 255, 255);
+  text-align: center;
+  padding: 5px 16px;
+}
+
+ header {
+  padding: 20px 0;
+  text-align: center;
+  line-height: 2em;
+  color: #009EDB;
+}
+
+section {
+  font-family: Arial;
+  color:  #005B96;
+  text-align: center;
+}
+
+/*this is for the form*/
+form {
+  background-color: #FFFFFF;
+  padding: 10px;
+  max-width: 900px;
+  margin: 0 auto;
+
+}
+
+input[type=text] {
+  width: 100%;
+  padding: 12px 20px;
+  margin: 8px 0;
+  display: inline-block;
+  border: 1px solid #0179a8;
+  box-sizing: border-box;
+}
+
+input[type=submit] {
+  width: 100%;
+  background-color: #00db28;
+  color: white;
+  padding: 14px 20px;
+  margin: 8px 0;
+}
+
+input[type=reset] {
+  width: 100%;
+  background-color: #af4c4c;
+  color: white;
+  padding: 14px 20px;
+  margin: 8px 0;
+}
+
+/*for the gallery on past projects*/
+
+div.gallery {
+  margin: 5px;
+  border: 1px solid #ccc;
+  background-color: white;
+  width: 180px;
+  float: left;
+  
+}
+
+div.gallery img {
+  width: 180px;
+  height: 120px;
+}
+
+div.desc {
+  padding: 15px;
+  text-align: center;
+}
+
+/*for the text on accordian*/
+
+.accordion-body {
+  color: white;
+  background-color:#009EDB;
+  padding: 10px;
+}
+
+/*for the on card*/
+
+.card-title {
+  color: #005B96;
+  font-weight: bold;
+}
+
+.card-text {
+  font-size: 1rem;
+  color: #333333;
+}
+
+ footer {
+  clear: both;
+  color: #003B5C;
+  text-align: center;
+}
+
